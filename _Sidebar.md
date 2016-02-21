@@ -1,9 +1,9 @@
 ## Protect Your Girl Scout Cookies
 
 - [Introduction](Home)
-- [**Part 1**: Initial State](Part-1.-Initial-State)
-- [**Part 2**: Equipment List](Part-2.-Equipment-List)
-    - [GrovePi Setup](Part-2.-GrovePi-Setup)
+- [**Part 1**: Equipment List](Part-1.-Equipment-List)
+    - [GrovePi Setup](Part-1.-GrovePi-Setup)
+- [**Part 2**: Initial State](Part-2.-Initial-State)
 - [**Part 3**: Motion Detection](Part-3.-Motion-Detection)
     - [Hardware Setup](Part-3.-Hardware-Setup)
     - [Software Setup](Part-3.-Software-Setup)
