@@ -1,0 +1,15 @@
+## Protect Your Girl Scout Cookies
+
+- [Introduction](Home)
+- [**Part 1**: Initial State](Part-1.-Initial-State)
+- [**Part 2**: GrovePi](Part-2.-GrovePi)
+    - [GrovePi Setup](Part-2.-GrovePi-Setup)
+- [**Part 3**: Motion Detection](Part-3.-Motion-Detection)
+    - [Hardware Setup](Part-3.-Hardware-Setup)
+    - [Software Setup](Part-3.-Software-Setup)
+    - [Configure Motion Alerts](Part-3.-Configure-Motion-Alerts)
+- [**Part 4**: Proximity Detection](Part-4.-Proximity-Detection)
+    - [Hardware Setup](Part-4.-Hardware-Setup)
+    - [Software Setup](Part-4.-Software-Setup)
+    - [Configure Proximity Alerts](Part-4.-Configure-Proximity-Alerts)
+- [**Part 5**: Put it All Together](Part-5.-Put-it-All-Together)
