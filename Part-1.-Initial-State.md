@@ -1,4 +1,4 @@
-We want to stream all of our GrovePi data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
+We want to stream all of our data to a cloud service and have that service turn our data into programmable notifications and even a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
 
 ###Step 1: Register for Initial State Account
 Go to [https://www.initialstate.com/app#/register/](https://www.initialstate.com/app#/register/) and create a new account.
@@ -79,6 +79,6 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 ![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
 
-You are now ready to start streaming real data from your GrovePi and more.
+You are now ready to start streaming real data from your Raspberry Pi and more.
 
 [<< Part 1: Introduction](Home) - [Part 2: Equipment List >>](Part-2.-Equipment-List)
