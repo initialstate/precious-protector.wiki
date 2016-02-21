@@ -22,4 +22,4 @@ In this step-by-step tutorial, you will:
 - learn how to send sensor data in real-time to Initial State (https://www.initialstate.com), an Internet of Things data analytics and visualization platform.
 - learn how to configure instant SMS and email notifications on sensor readings.
 
-[Part 1: Initial State >>](Part-1.-Initial-State)
+[Part 1: Equipment List >>](Part-1.-Equipment-List)
