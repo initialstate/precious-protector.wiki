@@ -81,4 +81,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from your GrovePi and more.
 
-[<< Part 1: Introduction](Home) - [Part 2: GrovePi >>](Part-2.-GrovePi)
+[<< Part 1: Introduction](Home) - [Part 2: Equipment List >>](Part-2.-Equipment-List)
