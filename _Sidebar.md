@@ -2,7 +2,7 @@
 
 - [Introduction](Home)
 - [**Part 1**: Initial State](Part-1.-Initial-State)
-- [**Part 2**: GrovePi](Part-2.-GrovePi)
+- [**Part 2**: Equipment List](Part-2.-Equipment-List)
     - [GrovePi Setup](Part-2.-GrovePi-Setup)
 - [**Part 3**: Motion Detection](Part-3.-Motion-Detection)
     - [Hardware Setup](Part-3.-Hardware-Setup)
