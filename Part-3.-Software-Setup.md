@@ -51,6 +51,8 @@ $ sudo python grovepi_pir.py
 
 6) Go to your Initial State account and look for a new bucket called "Office Log" (or whatever your named your ROOM_NAME; you may have to refresh the browser page to see the new bucket). Click on this bucket then click on the Tiles icon.
 
-To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
+![PIR Motion Sensor in Tiles](https://github.com/InitialState/precious-protector/wiki/img/pir_tiles.png)
+
+As someone comes within range of the motion sensor, the Office Motion tile will toggle between "inactive" and "active". You can also see this happen on the command prompt where you kicked off your script. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
 
 [<< Part 3: Hardware Setup](Part-3.-Hardware-Setup) - [Part 3: Configure Motion Alerts >>](Part-3.-Configure-Motion-Alerts)
