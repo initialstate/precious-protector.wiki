@@ -19,4 +19,8 @@ We are going to follow the Trigger notification setup process outlined at http:/
 
 Your trigger is now live and will fire when the condition is met. Click done to return to the main screen.
 
+![PIR SMS](https://github.com/InitialState/precious-protector/wiki/img/pir_sms.png)
+
+Activate your motion sensor by getting near it. You should get a text message within seconds. 
+
 [<< Part 3: Software Setup](Part-3.-Software-Setup) - [Part 4: Proximity Detection >>](Part-4.-Proximity-Detection)
