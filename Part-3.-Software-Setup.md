@@ -55,4 +55,10 @@ $ sudo python grovepi_pir.py
 
 As someone comes within range of the motion sensor, the Office Motion tile will toggle between "inactive" and "active". You can also see this happen on the command prompt where you kicked off your script. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
 
+Click on the Waves icon.
+
+![PIR Motion Sensor in Waves](https://github.com/InitialState/precious-protector/wiki/img/pir_waves.png)
+
+Waves gives you another view of the historical data of your PIR sensor. You can collect statistics and even transform data in Waves. To learn more about the different things you can do with Waves, check out http://support.initialstate.com/knowledgebase/topics/74567-waves.
+
 [<< Part 3: Hardware Setup](Part-3.-Hardware-Setup) - [Part 3: Configure Motion Alerts >>](Part-3.-Configure-Motion-Alerts)
