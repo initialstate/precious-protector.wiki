@@ -59,6 +59,6 @@ As someone comes closer to the ultrasonic sensor, the Proximity to Cookies(cm) t
 
 ![Ultrasonic Sensor in Waves](https://github.com/InitialState/precious-protector/wiki/img/usr_waves.png)
 
-Now you have an audit log of every time anyone gets near your cookies. This could come in handy during any accusation sessions.
+Now you have an audit log of every time anyone gets near your cookies. This could come in handy in case of accusation.
 
 [<< Part 4: Hardware Setup](Part-4.-Hardware-Setup) - [Part 4: Configure Proximity Alerts >>](Part-4.-Configure-Proximity-Alerts)
