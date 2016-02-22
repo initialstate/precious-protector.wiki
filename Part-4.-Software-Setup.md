@@ -57,5 +57,8 @@ $ sudo python grovepi_usr.py
 
 As someone comes closer to the ultrasonic sensor, the Proximity to Cookies(cm) tile will update with the distance. You can also see this happen on the command prompt where you kicked off your script. Every time someone gets close enough to our cookies, the Cookies Compromised stream gets another value.  This is best seen in Waves:
 
+![Ultrasonic Sensor in Waves](https://github.com/InitialState/precious-protector/wiki/img/usr_waves.png)
+
+Now you have an audit log of every time anyone gets near your cookies. This could come in handy during any accusation sessions.
 
 [<< Part 4: Hardware Setup](Part-4.-Hardware-Setup) - [Part 4: Configure Proximity Alerts >>](Part-4.-Configure-Proximity-Alerts)
