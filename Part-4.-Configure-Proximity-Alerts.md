@@ -19,7 +19,7 @@ We are going to follow the Trigger notification setup process outlined at http:/
 
 Your trigger is now live and will fire when the condition is met. Click done to return to the main screen.
 
-![PIR SMS](https://github.com/InitialState/precious-protector/wiki/img/pir_sms.png)
+![PIR SMS](https://github.com/InitialState/precious-protector/wiki/img/usr_sms.png)
 
 Get close to your ultrasonic range finder sensor. You should get a text message within seconds. 
 
