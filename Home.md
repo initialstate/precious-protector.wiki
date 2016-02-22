@@ -9,7 +9,7 @@ Admit it. Few things in this world bother you more than when someone opens up yo
 
 ![My Precious](https://github.com/InitialState/precious-protector/wiki/img/Precious.gif)
 
-We are going to build our own layered security system around our cookie stash using a Raspberry Pi, a couple of sensors, and a cloud service. You will receive an SMS alert the instant someone is near your cookies and the instant someone touches your cookies. 
+We are going to build our own layered security system around our cookie stash using a Raspberry Pi, a couple of sensors, and a cloud service. You will receive a SMS alert the instant someone is near your cookies and the instant someone touches your cookies. 
 
 ```
 Project level: Beginner
