@@ -49,6 +49,8 @@ $ sudo python grovepi_pir.py
 
 > $ sudo python grovepi_pir.py
 
+> Another Note: If you get an error saying "AttributeError: 'module' object has no attribute 'pinMode'", comment out or remove line 17 in the script: #grovepi.pinMode(PIR_SENSOR_PIN,"INPUT")
+
 6) Go to your Initial State account and look for a new bucket called "Office Log" (or whatever your named your ROOM_NAME; you may have to refresh the browser page to see the new bucket). Click on this bucket then click on the Tiles icon.
 
 ![PIR Motion Sensor in Tiles](https://github.com/InitialState/precious-protector/wiki/img/pir_tiles.png)
