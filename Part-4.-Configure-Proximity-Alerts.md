@@ -2,7 +2,7 @@
 
 Now that proximity data is flowing into our Initial State account, let's create a SMS text alert whenever our someone gets too close.  
 
-> _*Trigger notifications are currently in Alpha. Email contact@initialstate.com for an invitation to be a part of the Trigger development experience._
+> _*Trigger notifications are only available on the Personal tier_
 
 We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
 
