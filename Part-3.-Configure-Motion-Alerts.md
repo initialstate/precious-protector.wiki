@@ -2,7 +2,7 @@
 
 Now that data is flowing into our Initial State account, let's create a SMS text alert whenever our motion sensor detects motion.  
 
-> _*Trigger notifications are only available on the Personal tier*_
+> _*Trigger notifications are only available on the Individual tier*_
 
 We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
 
