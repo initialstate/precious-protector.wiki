@@ -55,12 +55,12 @@ $ sudo python grovepi_pir.py
 
 ![PIR Motion Sensor in Tiles](https://github.com/InitialState/precious-protector/wiki/img/pir_tiles.png)
 
-As someone comes within range of the motion sensor, the Office Motion tile will toggle between "inactive" and "active". You can also see this happen on the command prompt where you kicked off your script. To learn more about the many things you can do with Tiles, check out http://support.initialstate.com/knowledgebase/topics/102613-tiles.
+As someone comes within range of the motion sensor, the Office Motion tile will toggle between "inactive" and "active". You can also see this happen on the command prompt where you kicked off your script. To learn more about the many things you can do with Tiles, check out [the Tiles support page](https://support.initialstate.com/hc/en-us/articles/360002665692-Introduction-to-Tiles?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Precious%20Protector%20-%20%5BFUS%5D%20-%20Tiles%20Support).
 
 Click on the Waves icon.
 
 ![PIR Motion Sensor in Waves](https://github.com/InitialState/precious-protector/wiki/img/pir_waves.png)
 
-Waves gives you another view of the historical data of your PIR sensor. You can collect statistics and even transform data in Waves. To learn more about the different things you can do with Waves, check out http://support.initialstate.com/knowledgebase/topics/74567-waves.
+Waves gives you another view of the historical data of your PIR sensor. You can collect statistics and even transform data in Waves. To learn more about the different things you can do with Waves, check out [the Waves support page](https://support.initialstate.com/hc/en-us/articles/360002856752-Introduction-to-Waves?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Precious%20Protector%20-%20%5BFUS%5D%20-%20Waves%20Support).
 
 [<< Part 3: Hardware Setup](Part-3.-Hardware-Setup) - [Part 3: Configure Motion Alerts >>](Part-3.-Configure-Motion-Alerts)
