@@ -19,7 +19,7 @@ Importance of completion: Is there even a question here?
 
 In this step-by-step tutorial, you will:
 - learn how to use a GrovePi (http://www.dexterindustries.com/grovepi/) to quickly connect sensors that can be read by a simple Python script on a Raspberry Pi (http://www.raspberrypi.org)
-- learn how to send sensor data in real-time to Initial State (https://www.initialstate.com), an Internet of Things data analytics and visualization platform.
+- learn how to send sensor data in real-time to Initial State ([https://www.initialstate.com](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Precious%20Protector%20-%20%5BSU%5D%20-%20Initial%20State%20webpage)), an Internet of Things data analytics and visualization platform.
 - learn how to configure instant SMS and email notifications on sensor readings.
 
 [Part 1: Equipment List >>](Part-1.-Equipment-List)
