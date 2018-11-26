@@ -2,9 +2,7 @@
 
 Now that data is flowing into our Initial State account, let's create a SMS text alert whenever our motion sensor detects motion.  
 
-> _*Trigger notifications are only available on the Individual tier*_
-
-We are going to follow the Trigger notification setup process outlined at http://support.initialstate.com/knowledgebase/articles/834354-triggers-adding-a-trigger.  
+We are going to follow the Trigger notification setup process outlined [here](https://support.initialstate.com/hc/en-us/articles/360002992631-Getting-Started-with-Triggers-Step-By-Step-Test-?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Precious%20Protector%20-%20%5BFUS%5D%20-%20Trigger%20Support).  
 
 1. Make sure your pir motion data bucket is loaded
 2. Click on the bucket's settings in the data shelf (under its name)
